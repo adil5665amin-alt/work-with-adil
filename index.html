@@ -1,0 +1,699 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Work with Adil Abdullah Azmat | Creator and affiliate systems for TikTok Shop and Meta</title>
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<meta name="description" content="Your creators got the sample. Most never posted. Adil builds the creator and affiliate systems that get them posting and selling, on TikTok Shop and Meta.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Geist+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F7F5EF; --sheet:#FFFFFF; --ink:#141414; --olive:#6FD35B; --deep:#2F7D3A; --soft:rgba(11,11,11,.66); --rule:rgba(11,11,11,.14);
+  --display:"Montserrat","Segoe UI",sans-serif; --text:"Inter","Segoe UI",sans-serif; --mono:"JetBrains Mono",Consolas,monospace;
+  --w:1120px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:var(--text);font-size:19px;line-height:1.6;
+  background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 47px,rgba(11,11,11,.05) 47px,rgba(11,11,11,.05) 48px)}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--deep);outline-offset:3px}
+.wrap{width:min(var(--w),100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--display);font-weight:700;text-transform:uppercase;line-height:.96;letter-spacing:-.005em}
+h1{font-size:clamp(3.1rem,8.2vw,6.6rem);line-height:1.02}
+h2{font-size:clamp(2.2rem,5vw,3.9rem);max-width:17ch}
+h3{font-size:1.75rem;line-height:1.02}
+p{max-width:62ch}
+.lede{font-size:1.28rem;line-height:1.5;color:var(--soft)}
+.mark{background:var(--olive);padding:0 .12em;box-decoration-break:clone;-webkit-box-decoration-break:clone;
+  background-size:0 100%;background-repeat:no-repeat;background-image:linear-gradient(var(--olive),var(--olive));background-color:transparent;
+  animation:wipe .9s .5s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes wipe{to{background-size:100% 100%}}
+section{padding:96px 0}
+.seam{width:150px;height:14px;margin-bottom:22px;position:relative;
+  background:repeating-linear-gradient(112deg,var(--ink) 0,var(--ink) 2.4px,transparent 2.4px,transparent 10px)}
+.seam::after{content:"";position:absolute;left:0;right:0;top:6px;height:2px;background:var(--ink)}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:rgba(247,245,239,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:18px}
+.brand{font-family:var(--display);font-weight:700;font-size:1.3rem;text-transform:uppercase;text-decoration:none;letter-spacing:.01em}
+.nav nav{display:flex;gap:26px;font-size:1rem}
+.nav nav a{text-decoration:none;color:var(--soft)}
+.nav nav a:hover{color:var(--ink)}
+.btn{display:inline-block;font-family:var(--display);font-weight:700;font-size:1.25rem;text-transform:uppercase;text-decoration:none;
+  padding:13px 24px 12px;border:2px solid var(--ink);background:var(--ink);color:var(--sheet);cursor:pointer;line-height:1;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--olive)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{font-size:1.05rem;padding:9px 16px 8px}
+
+/* hero */
+.hero{padding:70px 0 84px}
+.hero .wrap{display:grid;grid-template-columns:1.08fr .92fr;gap:56px;align-items:center}
+.hero .lede{margin:26px 0 30px}
+.cta{display:flex;flex-wrap:wrap;gap:14px}
+.where{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-top:34px;font-size:.98rem;color:var(--soft)}
+.where span.i{display:inline-flex;align-items:center;gap:7px}
+.where img{width:18px;height:18px;opacity:.8}
+
+/* tracker demo */
+.sheet{background:var(--sheet);border:2px solid var(--ink);box-shadow:10px 10px 0 var(--ink)}
+.sheet header{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 16px;border-bottom:2px solid var(--ink)}
+.sheet header strong{font-family:var(--display);font-size:1.3rem;text-transform:uppercase;line-height:1}
+.toggle{display:flex;border:2px solid var(--ink)}
+.toggle button{font-family:var(--display);font-weight:600;font-size:1rem;text-transform:uppercase;padding:7px 11px 6px;border:0;background:transparent;cursor:pointer;color:var(--ink)}
+.toggle button[aria-pressed="true"]{background:var(--ink);color:var(--sheet)}
+table{width:100%;border-collapse:collapse;font-size:.98rem}
+th{font-family:var(--display);font-weight:600;text-transform:uppercase;text-align:left;font-size:.95rem;padding:9px 16px;border-bottom:1px solid var(--rule);color:var(--soft)}
+td{padding:10px 16px;border-bottom:1px solid var(--rule)}
+td.s{font-family:var(--display);font-weight:600;font-size:1.08rem;text-transform:uppercase;transition:background .35s,color .35s}
+td.s.no{color:rgba(11,11,11,.42)}
+td.s.yes{background:var(--olive)}
+.sheet footer{display:flex;justify-content:space-between;gap:12px;padding:13px 16px;font-size:.92rem;color:var(--soft)}
+.sheet footer b{font-family:var(--display);font-size:1.5rem;color:var(--ink);line-height:1}
+
+/* stats */
+.stats{background:var(--ink);color:var(--sheet);padding:70px 0;background-image:none}
+.stats .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:34px}
+.stat b{display:block;font-family:var(--display);font-weight:700;font-size:clamp(3rem,6vw,4.9rem);line-height:.9;color:var(--olive)}
+.stat span{display:block;margin-top:12px;font-size:1.02rem;line-height:1.4;color:#CFCBBE}
+.stats small{display:block;margin-top:34px;color:#9A9A93;font-size:.9rem}
+
+/* problems */
+.checks{list-style:none;margin-top:34px;border-top:2px solid var(--ink);max-width:860px}
+.checks li{border-bottom:1px solid var(--rule)}
+.checks label{display:flex;gap:16px;align-items:flex-start;padding:17px 4px;cursor:pointer;font-size:1.22rem;line-height:1.35}
+.checks input{appearance:none;flex:0 0 26px;height:26px;border:2px solid var(--ink);margin-top:2px;background:var(--sheet);cursor:pointer;position:relative}
+.checks input:checked{background:var(--olive)}
+.checks input:checked::after{content:"";position:absolute;left:7px;top:2px;width:7px;height:13px;border:solid var(--ink);border-width:0 3px 3px 0;transform:rotate(45deg)}
+.tally{margin-top:26px;display:flex;flex-wrap:wrap;align-items:center;gap:16px}
+.tally p{font-size:1.08rem;color:var(--soft)}
+
+/* why */
+.why .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px}
+.why p+p{margin-top:16px}
+.pillars{margin-top:34px;display:grid;gap:22px}
+.pillars div{padding-left:18px;border-left:4px solid var(--olive)}
+.pillars h3{margin-bottom:6px}
+.pillars p{color:var(--soft);font-size:1.05rem}
+
+/* work */
+.work{display:grid;grid-template-columns:repeat(12,1fr);gap:26px;margin-top:40px}
+.case{grid-column:span 6;background:var(--sheet);border:2px solid var(--ink);display:flex;flex-direction:column}
+.case.wide{grid-column:span 12;flex-direction:row}
+.case .txt{padding:24px 26px 26px;flex:1}
+.case h3{margin-bottom:10px}
+.case p{font-size:1.05rem;color:var(--soft)}
+.case ul{margin:12px 0 0 20px;font-size:1.02rem;color:var(--soft)}
+.case figure{border-top:2px solid var(--ink);background:var(--paper);position:relative;padding:22px 22px 44px}
+.case.wide figure{border-top:0;border-left:2px solid var(--ink);flex:0 0 46%}
+.case figure img{width:100%;height:330px;object-fit:contain;filter:drop-shadow(6px 6px 0 rgba(11,11,11,.9))}
+.case.wide figure img{height:400px}
+.case figcaption{position:absolute;left:0;bottom:0;background:var(--sheet);border-top:2px solid var(--ink);border-right:2px solid var(--ink);padding:5px 10px;font-size:.84rem}
+.flow{list-style:none;display:grid;gap:10px;counter-reset:f}
+.flow li{counter-increment:f;display:flex;align-items:center;gap:14px;background:var(--sheet);border:2px solid var(--ink);padding:12px 16px;font-family:var(--display);font-weight:600;font-size:1.25rem;text-transform:uppercase;line-height:1.05}
+.flow li::before{content:counter(f);flex:0 0 30px;height:30px;display:grid;place-items:center;background:var(--olive);font-size:1.1rem}
+.flow li small{display:block;font-family:var(--text);font-weight:400;font-size:.92rem;text-transform:none;color:var(--soft);line-height:1.3;margin-top:2px}
+.slot{display:none;border-top:2px dashed var(--deep);padding:16px 26px;font-size:.95rem;color:var(--deep);background:rgba(138,154,75,.14)}
+body.draft .slot{display:block}
+
+.case.full{grid-column:span 12}
+.case figure.shot{padding:22px 22px 48px}
+.case figure.shot img{height:auto;max-height:520px;filter:none;border:2px solid var(--ink);background:#fff}
+.case figure video{width:100%;height:330px;object-fit:contain;background:var(--ink);display:block}
+.duo{display:grid;grid-template-columns:1.7fr 1fr;gap:16px;align-items:start}
+.duo.even{grid-template-columns:1fr 1fr}
+.duo.even img{height:330px;object-fit:cover;filter:none;border:2px solid var(--ink)}
+.nav .brand{display:flex;align-items:center;gap:10px}
+.nav .brand img{width:30px;height:30px;display:block}
+.why .photo{margin-top:26px;width:100%;max-width:340px;aspect-ratio:3/4;object-fit:cover;object-position:50% 70%;border:2px solid var(--ink);box-shadow:8px 8px 0 var(--ink);display:block}
+@media (max-width:900px){.duo{grid-template-columns:1fr}}
+.case h3 img{display:inline-block;height:20px;width:20px;vertical-align:-2px;margin-right:9px}
+.mentor{margin-top:34px;padding:22px 24px;border:2px solid var(--ink);background:var(--sheet);max-width:900px}
+.mentor h3{margin-bottom:6px}
+.mentor p{color:var(--soft);font-size:1.05rem}
+/* steps */
+.steps{counter-reset:s;list-style:none;margin-top:38px;display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:2px solid var(--ink);background:var(--sheet)}
+.steps li{counter-increment:s;padding:26px 22px 28px;border-right:1px solid var(--rule)}
+.steps li:last-child{border-right:0}
+.steps li::before{content:counter(s);font-family:var(--display);font-weight:700;font-size:3.2rem;line-height:.9;color:var(--olive);display:block;margin-bottom:12px}
+.steps p{font-size:1.02rem;color:var(--soft);margin-top:8px}
+.takes{margin-top:44px;columns:2;column-gap:50px;max-width:900px;list-style:none}
+.takes li{break-inside:avoid;padding:11px 0;border-bottom:1px solid var(--rule);font-size:1.1rem}
+
+/* trust */
+.trust{background:var(--sheet);border-block:2px solid var(--ink);background-image:none}
+.quote-slot{display:none;margin-top:30px;border:2px dashed var(--deep);padding:26px;color:var(--deep);max-width:760px}
+body.draft .quote-slot{display:block}
+
+/* contact */
+.contact{background:var(--ink);color:var(--sheet);background-image:none}
+.contact h2{max-width:14ch}
+.contact .lede{color:#CFCBBE;margin:22px 0 32px}
+.contact .btn{background:var(--olive);border-color:var(--olive);color:var(--ink)}
+.contact .btn.ghost{background:transparent;color:var(--sheet);border-color:var(--sheet)}
+.contact .btn:hover{box-shadow:5px 5px 0 var(--sheet)}
+.lines{margin-top:44px;display:grid;grid-template-columns:repeat(3,1fr);gap:26px;border-top:1px solid rgba(247,244,236,.25);padding-top:30px}
+.lines div span{display:block;color:#9A9A93;font-size:.95rem}
+.lines a{font-family:var(--display);font-weight:600;font-size:1.6rem;text-decoration:none;line-height:1.2}
+.lines a:hover{color:var(--olive)}
+footer.end{background:var(--ink);color:#9A9A93;padding:26px 0 40px;font-size:.92rem}
+footer.end .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;border-top:1px solid rgba(247,244,236,.18);padding-top:22px}
+footer.end a{margin-left:18px}
+
+@media (max-width:900px){
+  body{font-size:18px}
+  section{padding:68px 0}
+  .nav nav{display:none}
+  .hero{padding:44px 0 60px}
+  .hero .wrap,.why .wrap{grid-template-columns:1fr;gap:40px}
+  .stats .grid{grid-template-columns:1fr 1fr;gap:34px 22px}
+  .case,.case.wide{grid-column:span 12;flex-direction:column}
+  .case.wide figure{border-left:0;border-top:2px solid var(--ink)}
+  .case.wide figure img{height:330px}
+  .steps{grid-template-columns:1fr 1fr}
+  .steps li{border-bottom:1px solid var(--rule)}
+  .takes{columns:1}
+  .lines{grid-template-columns:1fr}
+  .sheet{box-shadow:6px 6px 0 var(--ink)}
+}
+@media (max-width:520px){ .steps{grid-template-columns:1fr} th,td{padding:9px 10px} .brand{font-size:1.1rem} }
+@media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto} .mark{animation:none;background-size:100% 100%} td.s,.btn{transition:none} }
+/* look v2 (18 Nov 2026): charcoal, paper, one bright green; Montserrat headlines, Inter body */
+body{background-image:none;font-size:18px}
+h1,h2,h3{text-transform:none;font-weight:600;letter-spacing:-.04em;line-height:1.03}
+h1{font-size:clamp(2.5rem,6.2vw,5rem)} h2{font-size:clamp(1.9rem,4vw,3.1rem);max-width:20ch} h3{font-size:1.35rem;letter-spacing:-.02em;line-height:1.15}
+.brand,.btn,.sheet header strong,.toggle button,th,td.s,.flow li{text-transform:none;letter-spacing:-.01em}
+.brand{font-size:1.1rem;font-weight:600}
+.btn{font-weight:600;font-size:1.02rem;border-radius:10px;padding:14px 22px}
+.btn.small{font-size:.95rem;padding:10px 16px}
+.btn:hover{box-shadow:0 10px 26px rgba(111,211,91,.45)}
+.sheet,.case,.flow li{border-radius:14px;overflow:hidden}
+.sheet{box-shadow:0 18px 50px rgba(20,20,20,.14)}
+th{font-family:var(--mono);font-size:.74rem;letter-spacing:.12em;text-transform:uppercase}
+td.s{font-size:.98rem} .flow li{font-size:1.08rem}
+.stat b{letter-spacing:-.04em;font-weight:600;font-size:clamp(2.4rem,4.6vw,3.8rem);line-height:1}
+.steps li::before{font-weight:600;font-size:2.6rem}
+.sheet header strong{font-size:1.05rem} .toggle button{font-size:.85rem}
+.seam{height:3px;width:56px;background:var(--olive)} .seam::after{display:none}
+/* contact, look v2 */
+.contact{position:relative;overflow:hidden;background:#141414;background-image:radial-gradient(60% 90% at 100% 0,rgba(111,211,91,.22),transparent 60%),radial-gradient(45% 80% at 0 100%,rgba(94,143,140,.22),transparent 65%)}
+.contact .kick{display:flex;align-items:center;gap:12px;font-family:var(--mono);text-transform:uppercase;letter-spacing:.16em;font-size:.78rem;color:var(--olive);margin-bottom:18px}
+.contact .kick::before{content:'';width:40px;height:2px;background:var(--olive)}
+.contact h2{font-size:clamp(2.4rem,5.4vw,4.4rem);max-width:16ch}
+.contact h2 em{font-style:normal;color:var(--olive)}
+.contact .lede{color:#D9D9D4}
+.contact .btn:hover{box-shadow:0 10px 26px rgba(111,211,91,.45)}
+.contact .btn.ghost{border-color:rgba(255,255,255,.35)}
+.apply{margin-top:44px;border:1.5px solid rgba(255,255,255,.2);background:rgba(255,255,255,.05);border-radius:14px;padding:clamp(18px,3vw,30px);max-width:860px;scroll-margin-top:90px}
+.apply h3{font-family:var(--display);font-weight:700;font-size:1.6rem;margin:0 0 8px}
+.apply-note{color:#D9D9D4;margin:0 0 22px;max-width:62ch}
+.apply-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:22px}
+.apply label{display:flex;flex-direction:column;gap:7px;font-family:var(--mono);text-transform:uppercase;letter-spacing:.1em;font-size:.7rem;color:var(--olive);min-width:0}
+.apply label.wide{grid-column:1/-1}
+.apply input,.apply select,.apply textarea{font:400 1rem var(--text);color:#fff;background:rgba(255,255,255,.08);border:1.5px solid rgba(255,255,255,.25);border-radius:10px;padding:12px 14px;width:100%;text-transform:none;letter-spacing:0}
+.apply select option{color:#141414}
+.apply input:focus,.apply select:focus,.apply textarea:focus{outline:2px solid var(--olive);outline-offset:1px}
+.apply button{cursor:pointer}
+.apply-msg{margin:16px 0 0;color:var(--olive);font-weight:600}
+.apply-msg:empty{display:none}
+@media (max-width:720px){.apply-grid{grid-template-columns:1fr}}
+.lines{border-top:0;padding-top:0;gap:16px}
+.lines div{border:1.5px solid rgba(255,255,255,.2);background:rgba(255,255,255,.05);border-radius:14px;padding:18px 20px}
+.lines div span{font-family:var(--mono);text-transform:uppercase;letter-spacing:.14em;font-size:.72rem;color:var(--olive);margin-bottom:8px}
+.lines a{font-size:1.2rem;letter-spacing:-.02em;word-break:break-word}
+.socials{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.socials a{font-family:var(--mono);text-transform:uppercase;letter-spacing:.12em;font-size:.76rem;font-weight:700;text-decoration:none;padding:9px 14px;border:1.5px solid rgba(255,255,255,.3);border-radius:8px;background:rgba(255,255,255,.07)}
+.socials a:hover{border-color:var(--olive);color:var(--olive)}
+footer.end{background:#141414}
+@media (max-width:760px){.lines{grid-template-columns:1fr}}
+/* look v3 (19 Nov 2026): black and green. Geist for text, Instrument Serif italic for the one phrase that matters, Geist Mono labels */
+:root{
+  --paper:#070A07; --sheet:#0F140F; --ink:#EEF3EA; --olive:#6FD35B; --deep:#A4EC93; --soft:rgba(238,243,234,.68); --rule:rgba(164,236,147,.13);
+  --line:rgba(164,236,147,.2); --on-green:#06110A;
+  --display:"Geist","Segoe UI",sans-serif; --text:"Geist","Segoe UI",sans-serif; --mono:"Geist Mono",Consolas,monospace; --serif:"Instrument Serif",Georgia,serif;
+  color-scheme:dark;
+}
+body{background:var(--paper);color:var(--ink);font-size:17.5px;line-height:1.65;-webkit-font-smoothing:antialiased;
+  background-image:radial-gradient(70% 50% at 85% 0,rgba(111,211,91,.13),transparent 60%),radial-gradient(50% 40% at 0 28%,rgba(94,143,140,.10),transparent 65%);background-repeat:no-repeat}
+::selection{background:var(--olive);color:var(--on-green)}
+h1,h2,h3{font-weight:600;letter-spacing:-.045em;text-wrap:balance}
+h1{font-size:clamp(2.6rem,6vw,5.1rem);line-height:1}
+h2{font-size:clamp(2rem,4.2vw,3.3rem);max-width:18ch;line-height:1.04}
+h3{letter-spacing:-.025em}
+p{max-width:58ch}
+.lede{font-size:1.2rem;line-height:1.55;max-width:46ch}
+section{padding:110px 0}
+.kick{display:flex;align-items:center;gap:12px;font-family:var(--mono);text-transform:uppercase;letter-spacing:.16em;font-size:.74rem;color:var(--olive);margin-bottom:22px}
+.kick::before{content:'';width:40px;height:1px;background:var(--olive)}
+.mark{background:none;animation:none;padding:0;color:var(--olive);font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.02em;font-size:1.08em}
+.contact h2 em{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.02em;font-size:1.08em}
+.seam{width:40px;height:1px;background:var(--olive);margin-bottom:26px}
+
+.nav{background:rgba(7,10,7,.78);backdrop-filter:blur(14px);border-bottom:1px solid var(--rule)}
+.nav nav a{font-size:.92rem;color:var(--soft)} .nav nav a:hover{color:var(--olive)}
+.nav .brand img{border-radius:8px;border:1px solid var(--line)}
+.btn{background:var(--olive);border:1.5px solid var(--olive);color:var(--on-green);border-radius:999px;font-weight:600;letter-spacing:-.01em;padding:14px 24px}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 34px rgba(111,211,91,.35)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn.ghost:hover{border-color:var(--olive);color:var(--olive);box-shadow:none}
+.contact{color:var(--ink);background:#050705;background-image:radial-gradient(60% 90% at 100% 0,rgba(111,211,91,.2),transparent 60%),radial-gradient(45% 80% at 0 100%,rgba(94,143,140,.18),transparent 65%);border-top:1px solid var(--rule)}
+.contact .btn{color:var(--on-green)} .contact .btn.ghost{color:var(--ink);border-color:var(--line)}
+.contact .btn:hover{box-shadow:0 12px 34px rgba(111,211,91,.35)} .contact .btn.ghost:hover{box-shadow:none}
+footer.end{background:#050705}
+
+.hero{padding:84px 0 100px}
+.hero .wrap{gap:64px}
+.where{font-family:var(--mono);font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;gap:10px 20px;margin-top:40px;padding-top:22px;border-top:1px solid var(--rule)}
+.where img,.case h3 img{filter:invert(1);opacity:.85}
+
+.sheet,.case,.flow li,.mentor,.steps{background:var(--sheet);border:1px solid var(--line);border-radius:18px}
+.sheet{box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 0 1px rgba(111,211,91,.06)}
+.sheet header{border-bottom:1px solid var(--line)}
+.toggle{border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.toggle button{color:var(--soft)} .toggle button[aria-pressed="true"]{background:var(--olive);color:var(--on-green)}
+th{color:var(--soft)} td.s.no{color:rgba(238,243,234,.38)} td.s.yes{background:rgba(111,211,91,.92);color:var(--on-green)}
+.sheet footer b{color:var(--olive)}
+
+.stats{background:#0B100B;color:var(--ink);border-block:1px solid var(--rule);padding:84px 0}
+.stat{padding-left:20px;border-left:1px solid var(--line)}
+.stat b{font-weight:500;letter-spacing:-.05em}
+.stat span{color:var(--soft);font-size:.98rem} .stats small{color:rgba(238,243,234,.45)}
+
+.checks{border-top:1px solid var(--line)}
+.checks label{font-size:1.14rem;padding:19px 4px}
+.checks input{border:1.5px solid var(--line);background:transparent;border-radius:7px}
+.checks input:checked{background:var(--olive);border-color:var(--olive)} .checks input:checked::after{border-color:var(--on-green)}
+
+.pillars div{border-left:1px solid var(--olive);padding-left:20px}
+.why .photo{border:1px solid var(--line);border-radius:18px;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.case figure{background:#0B100B;border-top:1px solid var(--line)}
+.case.wide figure{border-left:1px solid var(--line)}
+.case figure img{filter:none;border-radius:10px}
+.case figure.shot img,.duo.even img{border:1px solid var(--line);border-radius:10px}
+.case figcaption{background:var(--sheet);border-top:1px solid var(--line);border-right:1px solid var(--line);font-family:var(--mono);font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--soft);border-top-right-radius:10px}
+.case figure video{background:#000;border-radius:10px}
+.flow li::before{color:var(--on-green);border-radius:8px;font-weight:600}
+.steps li{border-right:1px solid var(--rule)} .steps li::before{font-family:var(--serif);font-style:italic;font-weight:400;font-size:3.2rem}
+.takes li{border-bottom:1px solid var(--rule)}
+.trust{background:#0B100B;border-block:1px solid var(--rule)}
+.apply,.lines div{border:1px solid var(--line);background:rgba(164,236,147,.04);border-radius:18px}
+.apply h3{font-weight:600;letter-spacing:-.03em}
+.apply input,.apply select,.apply textarea{background:rgba(238,243,234,.05);border:1px solid var(--line);color:var(--ink)}
+.apply select option{color:#111;background:#fff}
+.socials a{border:1px solid var(--line);background:transparent;border-radius:999px}
+@media (max-width:900px){
+  section{padding:76px 0} .hero{padding:52px 0 68px}
+  .case.wide figure{border-left:0;border-top:1px solid var(--line)}
+  .steps li{border-bottom:1px solid var(--rule)}
+  .stat{padding-left:14px}
+}
+@media (max-width:520px){ .nav .brand{font-size:.95rem;white-space:nowrap} .nav .btn.small{white-space:nowrap;padding:9px 14px;font-size:.85rem} }
+/* bolder type + services accordion (19 Nov 2026) */
+h1,h2{font-weight:700} h3{font-weight:700}
+.lede{color:rgba(238,243,234,.82)}
+.checks label,.flow li{font-weight:600}
+.stat b{font-weight:700} .btn{font-weight:700}
+.case p,.case ul,.pillars p,.steps p,.mentor p{color:rgba(238,243,234,.76)}
+.takes{columns:1;max-width:900px;border-top:1px solid var(--line);margin-top:54px}
+.takes li{padding:0;border-bottom:1px solid var(--line)}
+.takes summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:18px;padding:20px 4px;font-family:var(--display);font-weight:700;font-size:clamp(1.15rem,2.2vw,1.5rem);letter-spacing:-.03em;line-height:1.2}
+.takes summary::-webkit-details-marker{display:none}
+.takes summary::after{content:'+';flex:0 0 34px;height:34px;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;color:var(--olive);font-family:var(--mono);font-weight:500;font-size:1.1rem;transition:transform .2s,background .2s}
+.takes summary:hover{color:var(--olive)}
+.takes details[open] summary{color:var(--olive)}
+.takes details[open] summary::after{content:'\2212';background:var(--olive);color:var(--on-green);border-color:var(--olive)}
+.take-body{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:0 4px 24px}
+.take-body p{max-width:none;background:var(--sheet);border:1px solid var(--line);border-radius:14px;padding:16px 18px;font-size:1rem;line-height:1.5;color:rgba(238,243,234,.86)}
+.take-body p span{display:block;font-family:var(--mono);text-transform:uppercase;letter-spacing:.14em;font-size:.68rem;color:var(--olive);margin-bottom:8px}
+.take-body p:first-child{font-family:var(--serif);font-style:italic;font-size:1.3rem;line-height:1.25;color:var(--ink)}
+.take-body p:first-child span{font-style:normal}
+@media (max-width:720px){.take-body{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.takes summary::after{transition:none}}
+/* keep the visitor moving: progress line, quick access, gentle reveals (19 Nov 2026) */
+.prog{position:fixed;left:0;top:0;height:2px;width:100%;background:var(--olive);transform:scaleX(0);transform-origin:0 50%;z-index:30}
+.dock{position:fixed;left:18px;bottom:18px;z-index:25;display:flex;gap:8px;padding:8px;border-radius:999px;background:rgba(7,10,7,.86);backdrop-filter:blur(12px);border:1px solid var(--line);box-shadow:0 18px 50px rgba(0,0,0,.6);transform:translateY(160%);opacity:0;transition:transform .35s,opacity .35s}
+.dock.on{transform:none;opacity:1}
+.dock .btn.ghost{background:transparent}
+.nav nav a.on{color:var(--olive)}
+.take-go{grid-column:1/-1;justify-self:start;font-family:var(--mono);text-transform:uppercase;letter-spacing:.12em;font-size:.74rem;font-weight:600;color:var(--olive);text-decoration:none;padding:6px 2px;border-bottom:1px solid transparent}
+.take-go:hover{border-bottom-color:var(--olive)}
+.case,.steps li,.lines div,.mentor{transition:transform .25s,border-color .25s}
+.case:hover,.mentor:hover{transform:translateY(-3px);border-color:rgba(164,236,147,.42)}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+.rv.in{opacity:1;transform:none}
+@media (max-width:520px){.dock{left:12px;bottom:66px}.dock .btn.small{padding:9px 14px;font-size:.85rem}}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.dock{transition:none}.case,.mentor{transition:none}}
+</style>
+</head>
+<body>
+
+<div class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="assets/logo.png" alt="">Adil Abdullah Azmat</a>
+    <nav aria-label="Page sections">
+      <a href="#results">Results</a><a href="#work">Work</a><a href="#how">How it works</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="btn small" href="#contact">Work with Adil</a>
+  </div>
+</div>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="kick">Work with Adil &middot; Creator &amp; affiliate systems</div>
+      <h1>Your creators got the sample. <span class="mark">Most never posted.</span></h1>
+      <p class="lede">I build the creator and affiliate systems that get them posting and selling, on TikTok Shop and Meta. I ran them quietly for brands for more than two years. Now I build them for yours.</p>
+      <div class="cta">
+        <a class="btn" href="https://wa.me/923430459156?text=Hi%20Adil%2C%20I%27d%20like%20to%20discuss%20my%20brand." target="_blank" rel="noopener">Let's discuss your brand</a>
+        <a class="btn ghost" href="#work">See the work</a>
+      </div>
+      <div class="where" aria-label="Platforms Adil works on">
+        Where I work:
+        <span class="i"><img src="assets/tiktok.svg" alt="">TikTok Shop</span>
+        <span class="i"><img src="assets/meta.svg" alt="">Meta</span>
+        <span class="i"><img src="assets/instagram.svg" alt="">Instagram</span>
+        <span class="i"><img src="assets/shopify.svg" alt="">Shopify</span>
+        <span class="i"><img src="assets/youtube.svg" alt="">YouTube</span>
+      </div>
+    </div>
+
+    <div class="sheet" aria-label="Illustration: a creator tracker with and without a system">
+      <header>
+        <strong>Creator tracker</strong>
+        <div class="toggle" role="group" aria-label="Show the tracker">
+          <button type="button" id="off" aria-pressed="true">No system</button>
+          <button type="button" id="on" aria-pressed="false">With a system</button>
+        </div>
+      </header>
+      <table>
+        <thead><tr><th>Creator</th><th>Sample</th><th>First video</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+      <footer><span>Illustration of the problem. Not client data.</span><span><b id="count">1</b> of 6 posted</span></footer>
+    </div>
+  </div>
+</section>
+
+<section class="stats" id="results">
+  <div class="wrap">
+    <div class="grid">
+      <div class="stat"><b data-n="2.5" data-pre="$" data-suf="M+">$2.5M+</b><span>in sales across the brands I've worked on</span></div>
+      <div class="stat"><b data-n="3000" data-suf="+">3,000+</b><span>creators coordinated on TikTok and Meta</span></div>
+      <div class="stat"><b data-n="12000" data-suf="+">12,000+</b><span>creator videos generated across the brands I've worked on</span></div>
+      <div class="stat"><b>Millions</b><span>of views on AI-generated content I planned and scaled</span></div>
+    </div>
+    <small>Numbers come from my own work across client brands. Brand names stay private unless the client has agreed.</small>
+  </div>
+</section>
+
+<section id="problems">
+  <div class="wrap">
+    <div class="seam"></div>
+    <h2>If this sounds like your week, tick it.</h2>
+    <ul class="checks">
+      <li><label><input type="checkbox" value="we spend on marketing and can't see what it brought back">We spend on marketing and can't point to what it brought back.</label></li>
+      <li><label><input type="checkbox" value="we can't find creators we can rely on">We can't find creators we can rely on.</label></li>
+      <li><label><input type="checkbox" value="our videos get views but not sales">Our videos get views. The sales don't follow.</label></li>
+      <li><label><input type="checkbox" value="we don't know which content actually works">We don't know which content actually works.</label></li>
+      <li><label><input type="checkbox" value="we have no real creator or content system">There's no real system for creators or content. It lives in one person's head.</label></li>
+      <li><label><input type="checkbox" value="we want to scale but lack the plan and the hands">We want to scale, but the plan and the hands aren't there.</label></li>
+    </ul>
+    <div class="tally">
+      <a class="btn" id="tallyBtn" href="https://wa.me/923430459156?text=Hi%20Adil%2C%20I%27d%20like%20to%20discuss%20my%20brand." target="_blank" rel="noopener">Send these to Adil on WhatsApp</a>
+      <p id="tallyText">Tick what's true and I'll get the list with your message.</p>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="why" style="padding-top:20px">
+  <div class="wrap">
+    <div>
+      <div class="seam"></div>
+      <h2>Why me</h2>
+      <img class="photo" src="assets/why.jpg" alt="A laptop on a marble desk with a phone, earbuds, a wristband and sticky notes" loading="lazy">
+    </div>
+    <div>
+      <p class="lede" style="color:var(--ink)">I didn't learn this from a course. I learned it by being the person it broke on.</p>
+      <p>I'm 20 and I work from Lahore. For more than two years I ran creator programs, content teams and TikTok Shop for brands, mostly unseen. I recruited the creators, wrote the briefs, built the trackers, trained the team and made the ads at night when nobody else delivered.</p>
+      <p>Along the way I produced 1,000+ pieces of content in our own studio and edited around 2,000 videos myself.</p>
+      <p>That's why I start with what's actually stuck in your program, not with a package.</p>
+      <div class="pillars">
+        <div><h3>Creative strategy</h3><p>What to make, for whom, with which hook. Decided from customer language and what's already selling, not from a guess.</p></div>
+        <div><h3>Team building</h3><p>I built and led a creative team of 10+ people. I can train yours to run the system without me in every chat.</p></div>
+        <div><h3>Research first</h3><p>Ad libraries, competitor creator programs, product data. I read them before you spend.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="work" style="padding-top:40px">
+  <div class="wrap">
+    <div class="seam"></div>
+    <h2>The work</h2>
+    <p class="lede" style="margin-top:18px">Real work for real brands. Client names stay private, so every screenshot has the brand, product and creator names covered.</p>
+
+    <div class="work">
+      <article class="case full">
+        <div class="txt">
+          <h3><img src="assets/tiktok.svg" alt="">Don Cabello, Spain: $40K a month, $100K+ in 4 months</h3>
+          <p>A haircare brand launching on TikTok Shop. It reached $40K a month and passed $100K in total sales in its first 4 months. I did the strategy and mentorship across the whole brand. I didn't run one campaign. I built the machine.</p>
+          <ul><li>Found the winning products and the videos that sell them</li><li>Built a creator army around those winners</li><li>Put the consistent creators on retainers</li><li>Added a bonus and incentive program so creators keep posting</li><li>Built the community and the tiers creators climb</li></ul>
+        </div>
+        <figure class="shot"><img src="assets/proof-sales.jpg" alt="Sales tracker view: 30-day revenue of 36.65 thousand pounds, up 29.98 percent, category rank 13, up 4 places" loading="lazy"><figcaption>Third-party sales tracker, 17 Oct to 15 Nov 2026.</figcaption></figure>
+      </article>
+      <article class="case full">
+        <div class="txt"><h3><img src="assets/tiktok.svg" alt="">A health brand: &pound;672K in 30 days</h3><p>I did the strategy for this brand. Sales up 11.09% on the month, and up 6 places to #16 in the Health category.</p></div>
+        <figure class="shot"><img src="assets/proof-sales-2.jpg" alt="Sales tracker view: 30-day revenue of 672.02 thousand pounds, up 11.09 percent, Health category rank 16, up 6 places" loading="lazy"><figcaption>Third-party sales tracker, 30 days. Brand name hidden.</figcaption></figure>
+      </article>
+
+      <article class="case wide">
+        <div class="txt">
+          <h3>Creator hub and creator management</h3>
+          <p>Every creator in one tracker: sample date, first video, sales, tier, next action. Rules for who gets a sample, who moves up and who gets chased this week.</p>
+          <ul><li>3,000+ creators coordinated across TikTok and Meta</li><li>180% ecommerce growth in 8 months through TikTok Shop optimisation</li><li>Tiers unlocked on sales, never on video count</li></ul>
+        </div>
+        <figure><img src="assets/tier-sheet.jpg" alt="A page from Adil's creator tier sheet showing three tiers and the rules for moving up" loading="lazy"><figcaption>My creator tier sheet</figcaption></figure>
+        <div class="slot" style="flex-basis:100%">Proof slot: a screenshot of your creator tracker or CRM, names blurred.</div>
+      </article>
+
+      <article class="case">
+        <div class="txt"><h3><img src="assets/shopify.svg" alt="">Affiliate and ambassador programs</h3><p>I studied how multiple brands run their ambassador programs, then built one for a skincare brand: the complete website, with the ambassador page and commission tiers inside it.</p><ul><li>Around 200 creators joined in the first week</li><li>Creators go from the site straight into the program</li><li>This is a live project I run now</li></ul></div>
+        <figure><img src="assets/carousel-tier.jpg" alt="A slide explaining the partner tier of a creator program" loading="lazy"><figcaption>From my tier system</figcaption></figure>
+        <div class="slot">Proof slot: your ambassador page and the tier table (15% to 40%).</div>
+      </article>
+
+      <article class="case">
+        <div class="txt"><h3><img src="assets/meta.svg" alt="">Meta ads and creator collaborations</h3><p>Creators found and invited through Meta's Creator Marketing Hub. Their best videos run as partnership and whitelisting ads, so the ad looks like the creator's own post, not a brand ad.</p><ul><li>One skincare brand: about 100 paid creators on about $20K</li><li>200+ premium videos and 600+ affiliate videos</li><li>5M+ impressions and 80K+ link clicks</li></ul></div>
+        <figure>
+          <ol class="flow">
+            <li><div>Find and filter creators<small>Meta Creator Marketing Hub</small></div></li>
+            <li><div>Send the collaboration request<small>Offer, brief and terms in one message</small></div></li>
+            <li><div>Creator posts<small>Reviewed against the brief</small></div></li>
+            <li><div>Winner becomes a partnership ad<small>With the creator's permission</small></div></li>
+            <li><div>Whitelisting ads from the creator's handle<small>Feels organic and native in the feed</small></div></li>
+          </ol>
+          <figcaption>How it runs (illustration)</figcaption>
+        </figure>
+        <div class="slot">Proof slot: an Ads Manager result you are allowed to show, and one partnership ad.</div>
+      </article>
+
+      <article class="case full">
+        <div class="txt"><h3><img src="assets/instagram.svg" alt="">Trybe creator campaigns and community</h3><p>Programs set up and run in Trybe: join link, welcome message, sample rules, briefs, content review and payouts. Below is a live program: a 156-creator community, a first-video-in-5-days challenge, and new creators joining the same day.</p></div>
+        <figure class="shot"><div class="duo"><img src="assets/proof-community.jpg" alt="A creator community chat with 156 members where a challenge asks for a first video within 5 days of the package landing" loading="lazy"><img src="assets/proof-joined.jpg" alt="Recent activity list showing four creators joining the brand within 16 hours" loading="lazy"></div><figcaption>A live program I run. Brand, product and creator names hidden.</figcaption></figure>
+      </article>
+
+      <article class="case">
+        <div class="txt"><h3>UGC and AI UGC</h3><p>Hooks written from real reviews, tested as quick AI versions, then briefed to real creators once a hook has proved itself. AI content is always labelled.</p></div>
+        <figure><video controls playsinline preload="none" poster="assets/ai-ugc.jpg" src="assets/ai-ugc.mp4" aria-label="AI-generated UGC sample video"></video><figcaption>AI-generated sample. Not a real customer.</figcaption></figure>
+      </article>
+
+      <article class="case">
+        <div class="txt"><h3><img src="assets/youtube.svg" alt="">AI content that reached millions</h3><p>AI-made series planned, produced and scaled to millions of views. Voice, script and edit run through a pipeline, so volume doesn't depend on one editor.</p></div>
+        <figure><video controls playsinline preload="none" poster="assets/ai-animated.jpg" src="assets/ai-animated.mp4" aria-label="AI-animated short film sample"></video><figcaption>AI-animated sample, 68 seconds</figcaption></figure>
+        <div class="slot">Proof slot: the analytics screenshot showing the views.</div>
+      </article>
+
+      <article class="case">
+        <div class="txt"><h3>Studio content at volume</h3><p>1,000+ pieces of content produced for a steamer brand, shot in our own studio: lights, backdrop, product on the table, edit the same day.</p></div>
+        <figure><div class="duo even"><img src="assets/back.jpg" alt="Adil seen from behind in a graphic T-shirt" loading="lazy"><img src="assets/studio-2.jpg" alt="A product photo studio with two softbox lights and a white backdrop" loading="lazy"></div><figcaption>Me, and our studio</figcaption></figure>
+      </article>
+
+      <article class="case">
+        <div class="txt"><h3><img src="assets/shopify.svg" alt="">Brand audits, websites and ecommerce</h3><p>Positioning, offers, product pages and full website audits. I break down how a brand really sells before changing anything.</p><ul><li>Built a complete brand website, ambassador setup included</li><li>Brands I have audited on my own: Medicube, Goli, Arrae, OLLY, Bloom, Gr&uuml;ns and RYZE. These are studies, not clients.</li></ul></div>
+        <figure><img src="assets/breakdown-board.jpg" alt="An evidence board from a brand breakdown showing a Meta Ad Library capture" loading="lazy"><figcaption>From a brand breakdown</figcaption></figure>
+        <div class="slot">Proof slot: a store you built, before and after if you have it.</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="seam"></div>
+    <h2>How we start</h2>
+    <ol class="steps">
+      <li><h3>Fit call</h3><p>20 minutes, free. You tell me what's stuck. I tell you if I can help.</p></li>
+      <li><h3>Audit</h3><p>From $350. A recorded walkthrough of your creator program and a 30-day plan. Credited if we continue.</p></li>
+      <li><h3>30-day pilot</h3><p>I build or fix the system and run an activation sprint with agreed targets.</p></li>
+      <li><h3>Monthly system</h3><p>Ongoing: recruiting, activation, briefs, content volume and a weekly report.</p></li>
+    </ol>
+    <ul class="takes">
+      <li><details open><summary>Creator and affiliate programs on TikTok Shop</summary><div class="take-body"><p><span>The pain</span>Creators join, samples go out, and nothing gets posted.</p><p><span>What I do about it</span>Most programs have an activation problem, not a recruiting problem. I build the path from sample to first video: a clear brief, a deadline, a first-post bonus and a weekly check on who posted.</p><a class="take-go" href="https://wa.me/923430459156?text=Hi%20Adil%2C%20I%27d%20like%20to%20talk%20about%3A%20Creator%20and%20affiliate%20programs%20on%20TikTok%20Shop" target="_blank" rel="noopener">Talk to me about this &rarr;</a></div></details></li>
+      <li><details><summary>Creator collaborations and partnership ads on Meta</summary><div class="take-body"><p><span>The pain</span>Your ads look like ads, and your best creator videos stay on TikTok.</p><p><span>What I do about it</span>The creator video that sells on TikTok Shop becomes the Meta ad. I set up the permissions, pick the winners by sales and run them as partnership ads from the creator&#39;s handle.</p><a class="take-go" href="https://wa.me/923430459156?text=Hi%20Adil%2C%20I%27d%20like%20to%20talk%20about%3A%20Creator%20collaborations%20and%20partnership%20ads%20on%20Meta" target="_blank" rel="noopener">Talk to me about this &rarr;</a></div></details></li>
+      <li><details><summary>Ambassador pages and commission tiers</summary><div class="take-body"><p><span>The pain</span>You pay every creator the same and the good ones still leave.</p><p><span>What I do about it</span>Commission for everyone, more only for the few who sell. I build the ambassador page, the tiers and the rules for moving up.</p><a class="take-go" href="https://wa.me/923430459156?text=Hi%20Adil%2C%20I%27d%20like%20to%20talk%20about%3A%20Ambassador%20pages%20and%20commission%20tiers" target="_blank" rel="noopener">Talk to me about this &rarr;</a></div></details></li>
+      <li><details><summary>UGC and AI UGC production</summary><div class="take-body"><p><span>The pain</span>You need more videos than your creators can make.</p><p><span>What I do about it</span>AI UGC is for testing hooks and angles fast, not for replacing creators. What wins goes to real creators. AI content is labelled where the platform asks for it.</p><a class="take-go" href="https://wa.me/923430459156?text=Hi%20Adil%2C%20I%27d%20like%20to%20talk%20about%3A%20UGC%20and%20AI%20UGC%20production" target="_blank" rel="noopener">Talk to me about this &rarr;</a></div></details></li>
+      <li><details><summary>Creative strategy and creator briefs</summary><div class="take-body"><p><span>The pain</span>Creators ask what to say, and every video comes back sounding the same.</p><p><span>What I do about it</span>Content is not a volume game. I read it in order: hook, angle, creator, then sales. What works becomes the next brief.</p><a class="take-go" href="https://wa.me/923430459156?text=Hi%20Adil%2C%20I%27d%20like%20to%20talk%20about%3A%20Creative%20strategy%20and%20creator%20briefs" target="_blank" rel="noopener">Talk to me about this &rarr;</a></div></details></li>
+      <li><details><summary>Creator CRM and tracker setup</summary><div class="take-body"><p><span>The pain</span>You can&#39;t tell which creator is actually selling. It all lives in DMs and one spreadsheet.</p><p><span>What I do about it</span>One tracker: who got a sample, who posted, who sold and who is owed. Built so your team can run it without me.</p><a class="take-go" href="https://wa.me/923430459156?text=Hi%20Adil%2C%20I%27d%20like%20to%20talk%20about%3A%20Creator%20CRM%20and%20tracker%20setup" target="_blank" rel="noopener">Talk to me about this &rarr;</a></div></details></li>
+      <li><details><summary>Website and brand audits</summary><div class="take-body"><p><span>The pain</span>Your videos get views. The sales don&#39;t follow.</p><p><span>What I do about it</span>I check the path from the video to the checkout: product page, offer, TikTok Shop listing and ads. You get the fixes ranked by what they are likely to move.</p><a class="take-go" href="https://wa.me/923430459156?text=Hi%20Adil%2C%20I%27d%20like%20to%20talk%20about%3A%20Website%20and%20brand%20audits" target="_blank" rel="noopener">Talk to me about this &rarr;</a></div></details></li>
+      <li><details><summary>Training programs for your team</summary><div class="take-body"><p><span>The pain</span>Your team is busy, but nobody owns the creator program.</p><p><span>What I do about it</span>Live sessions, recordings and written steps, so your team runs recruiting, activation and reporting themselves.</p><a class="take-go" href="https://wa.me/923430459156?text=Hi%20Adil%2C%20I%27d%20like%20to%20talk%20about%3A%20Training%20programs%20for%20your%20team" target="_blank" rel="noopener">Talk to me about this &rarr;</a></div></details></li>
+      <li><details><summary>One-on-one mentorship</summary><div class="take-body"><p><span>The pain</span>You want to do this yourself and don&#39;t know where to start.</p><p><span>What I do about it</span>One call at a time, recorded, with written notes and one thing to do before the next.</p><a class="take-go" href="https://wa.me/923430459156?text=Hi%20Adil%2C%20I%27d%20like%20to%20talk%20about%3A%20One-on-one%20mentorship" target="_blank" rel="noopener">Talk to me about this &rarr;</a></div></details></li>
+      <li><details><summary>Brand and growth strategy documents</summary><div class="take-body"><p><span>The pain</span>Everyone has a different idea of the plan, and none of it is written down.</p><p><span>What I do about it</span>A 90-day plan covering offer, creators, content and ads, short enough that people actually read it.</p><a class="take-go" href="https://wa.me/923430459156?text=Hi%20Adil%2C%20I%27d%20like%20to%20talk%20about%3A%20Brand%20and%20growth%20strategy%20documents" target="_blank" rel="noopener">Talk to me about this &rarr;</a></div></details></li>
+    </ul>
+    <div class="mentor"><h3>Mentorship and training</h3><p>Want to run it yourself? I guide founders, creators and team members one-on-one, and I train teams to run the whole creator system without me.</p></div>
+  </div>
+</section>
+
+<section class="trust" id="trust">
+  <div class="wrap">
+    <div class="seam"></div>
+    <h2>Who I've worked with</h2>
+    <p class="lede" style="margin-top:18px">Multiple brands in the United States, the UK and Spain, across beauty, skincare, health, supplements, home supplies and kitchen accessories. A lot of it is white-label products. In Spain I built the creator strategy for a haircare brand, Don Cabello, and I still advise them.</p>
+    <div class="quote-slot">Testimonial slot (draft only, hidden on the live page). I could not find a written client review to quote. Send me the real words from Don Cabello or another client, with their name and permission, and they go here exactly as written.</div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="kick">Work with Adil &middot; Creator &amp; affiliate systems</div>
+    <h2>Tell me <em>what's stuck.</em></h2>
+    <p class="lede">Send a message with your brand and the one thing that isn't working. I reply myself, within 48 hours.</p>
+    <div class="cta">
+      <a class="btn" href="https://wa.me/923430459156?text=Hi%20Adil%2C%20I%27d%20like%20to%20work%20with%20you.%20My%20brand%20is%3A" target="_blank" rel="noopener">Contact on WhatsApp</a>
+      <a class="btn ghost" href="#apply">Work with Adil: apply</a>
+      <a class="btn ghost" href="mailto:adil5665amin@gmail.com?subject=Working%20with%20Adil&body=My%20brand%3A%0AWhat%20is%20stuck%3A">Let's discuss your brand</a>
+    </div>
+    <form class="apply" id="apply" name="apply" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="apply">
+      <p hidden><label>Leave this empty <input name="bot-field"></label></p>
+      <h3>Apply to work with me</h3>
+      <p class="apply-note">I build creator and affiliate programs and systems for DTC brands, including TikTok Shop and Shopify. I reply within 48 hours. The right fits get a 20-minute fit call. The audit, pilot and retainer are paid.</p>
+      <div class="apply-grid">
+        <label>Your name<input name="name" required autocomplete="name"></label>
+        <label>Your role<input name="role" autocomplete="organization-title"></label>
+        <label>Email<input name="email" type="email" required autocomplete="email"></label>
+        <label>WhatsApp or phone (optional)<input name="phone" autocomplete="tel"></label>
+        <label>Brand name<input name="brand" required autocomplete="organization"></label>
+        <label>Website or store link<input name="website"></label>
+        <label>What you sell and the price range<input name="product"></label>
+        <label>Monthly revenue<select name="revenue"><option value="">Choose one</option><option>Under $10k</option><option>$10-50k</option><option>$50-250k</option><option>Over $250k</option></select></label>
+        <label>Where you sell (TikTok Shop, Shopify, other) and since when<input name="channels"></label>
+        <label>Creators in your program now, and how many posted last month<input name="creators"></label>
+        <label class="wide">The biggest problem with creators right now, in your words<textarea name="problem" rows="4" required></textarea></label>
+        <label>Monthly budget for creator growth<select name="budget"><option value="">Choose one</option><option>Under $500</option><option>$500-1,500</option><option>$1,500-3,000</option><option>$3,000-5,000</option><option>Over $5,000</option></select></label>
+      </div>
+      <button class="btn" type="submit">Send application</button>
+      <p class="apply-msg" id="applyMsg" role="status"></p>
+    </form>
+    <div class="lines">
+      <div><span>Phone and WhatsApp</span><a href="tel:+923430459156">+92 343 0459156</a></div>
+      <div><span>Second line</span><a href="tel:+18083012749">+1 808 301 2749</a></div>
+      <div><span>Email</span><a href="mailto:adil5665amin@gmail.com">adil5665amin@gmail.com</a></div>
+    </div>
+    <div class="socials"><a href="https://www.linkedin.com/in/adil-abdullah-azmat/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.instagram.com/adilabdullahazmat/" target="_blank" rel="noopener">Instagram</a><a href="https://x.com/adilazmat_" target="_blank" rel="noopener">X @adilazmat_</a></div>
+  </div>
+</section>
+</main>
+
+<div class="prog" id="prog" aria-hidden="true"></div>
+<div class="dock" id="dock">
+  <a class="btn small" href="#apply">Work with Adil</a>
+  <a class="btn small ghost" href="https://wa.me/923430459156?text=Hi%20Adil%2C%20I%27d%20like%20to%20discuss%20my%20brand." target="_blank" rel="noopener">WhatsApp</a>
+</div>
+
+<footer class="end">
+  <div class="wrap">
+    <span>© 2026 Adil Abdullah Azmat. Lahore, Pakistan.</span>
+    <span><a href="https://www.linkedin.com/in/adil-abdullah-azmat/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.instagram.com/adilabdullahazmat/" target="_blank" rel="noopener">Instagram</a><a href="https://x.com/adilazmat_" target="_blank" rel="noopener">X</a></span>
+  </div>
+</footer>
+
+<script>
+// Draft mode: add ?draft to the address to show the proof and testimonial slots.
+if (new URLSearchParams(location.search).has('draft')) document.body.classList.add('draft');
+
+// Hero tracker: the same six creators, with and without a system.
+const names = ['@creator_01','@creator_02','@creator_03','@creator_04','@creator_05','@creator_06'];
+const states = { off:[0,0,1,0,0,0], on:[1,1,1,1,0,1] };
+const rows = document.getElementById('rows'), count = document.getElementById('count');
+function draw(mode){
+  rows.innerHTML = names.map((n,i)=>`<tr><td>${n}</td><td>Delivered</td><td class="s ${states[mode][i]?'yes':'no'}">${states[mode][i]?'Posted':'No video'}</td></tr>`).join('');
+  count.textContent = states[mode].reduce((a,b)=>a+b,0);
+  document.getElementById('off').setAttribute('aria-pressed', mode==='off');
+  document.getElementById('on').setAttribute('aria-pressed', mode==='on');
+}
+document.getElementById('off').onclick=()=>draw('off');
+document.getElementById('on').onclick=()=>draw('on');
+draw('off');
+
+// Problems: ticked items go into the WhatsApp message.
+const boxes=[...document.querySelectorAll('.checks input')], tb=document.getElementById('tallyBtn'), tt=document.getElementById('tallyText');
+function tally(){
+  const picked=boxes.filter(b=>b.checked).map(b=>b.value);
+  const msg = picked.length ? "Hi Adil, I'd like to discuss my brand. What's true for us: "+picked.join('; ')+'.' : "Hi Adil, I'd like to discuss my brand.";
+  tb.href='https://wa.me/923430459156?text='+encodeURIComponent(msg);
+  tt.textContent = picked.length ? `${picked.length} ticked. They go into your message.` : "Tick what's true and I'll get the list with your message.";
+}
+boxes.forEach(b=>b.addEventListener('change',tally));
+
+// Quick access, progress line, active menu item and gentle reveals.
+(function(){
+  const dock=document.getElementById('dock'), prog=document.getElementById('prog'), hero=document.querySelector('.hero'), contact=document.getElementById('contact');
+  let inContact=false;
+  function onScroll(){
+    const h=document.documentElement, max=h.scrollHeight-innerHeight;
+    prog.style.transform='scaleX('+(max>0?Math.min(1,scrollY/max):0)+')';
+    dock.classList.toggle('on', scrollY>hero.offsetHeight*0.7 && !inContact);
+  }
+  addEventListener('scroll',onScroll,{passive:true}); onScroll();
+  if(!('IntersectionObserver' in window)) return;
+  new IntersectionObserver(es=>{inContact=es[0].isIntersecting; onScroll();},{rootMargin:'0px 0px -35% 0px'}).observe(contact);
+  const links=[...document.querySelectorAll('.nav nav a')];
+  const spy=new IntersectionObserver(es=>es.forEach(e=>{ if(!e.isIntersecting) return; links.forEach(a=>a.classList.toggle('on', a.getAttribute('href')==='#'+e.target.id)); }),{rootMargin:'-45% 0px -50% 0px'});
+  document.querySelectorAll('section[id]').forEach(x=>spy.observe(x));
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const io=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }),{threshold:.06});
+  document.querySelectorAll('.stat,.checks li,.pillars div,.case,.steps li,.takes li,.mentor,.apply,.lines div,section h2').forEach((el,i)=>{
+    if(el.getBoundingClientRect().top<innerHeight) return;
+    el.classList.add('rv'); el.style.transitionDelay=(i%4*60)+'ms'; io.observe(el);
+  });
+})();
+
+// Application form: send to Netlify without leaving the page.
+const af=document.getElementById('apply'), am=document.getElementById('applyMsg');
+af.addEventListener('submit',e=>{
+  e.preventDefault(); const b=af.querySelector('button'); b.disabled=true; am.textContent='Sending...';
+  fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(af)).toString()})
+    .then(r=>{ if(!r.ok) throw 0; af.reset(); am.textContent="Got it. I read every application myself and reply within 48 hours."; })
+    .catch(()=>{ am.textContent="That didn't send. Please message me on WhatsApp or email instead."; })
+    .finally(()=>{ b.disabled=false; });
+});
+
+// Stats count up once when they scroll into view.
+const fmt=(n,d)=>d?n.toFixed(1):Math.round(n).toLocaleString('en-US');
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{ if(!e.isIntersecting) return; io.unobserve(e.target);
+    const el=e.target, end=+el.dataset.n, dec=String(el.dataset.n).includes('.'), pre=el.dataset.pre||'', suf=el.dataset.suf||''; let t0;
+    const step=t=>{ t0??=t; const k=Math.min((t-t0)/900,1), v=end*(1-Math.pow(1-k,3)); el.textContent=pre+fmt(v,dec)+suf; if(k<1) requestAnimationFrame(step); };
+    requestAnimationFrame(step); }),{threshold:.6});
+  document.querySelectorAll('.stat b[data-n]').forEach(el=>io.observe(el));
+}
+</script>
+</body>
+</html>
